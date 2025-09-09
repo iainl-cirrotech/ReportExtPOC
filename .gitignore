@@ -1,0 +1,29 @@
+# AL/Business Central specific
+.alpackages/
+.snapshots/
+*.app
+rad.json
+
+# VS Code
+.vscode/launch.json
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Log files
+*.log
+
+# Dependencies
+node_modules/
+
+# IDE
+.vs/
+*.suo
+*.user
